@@ -116,7 +116,7 @@
     hideAfterFull: 10000,  // everything showing: after the app opens or after
                           // you bring things back
     hideAfterMin: 8000,    // minimized: right after you minimize
-    hideAfterTap: 8000,   // after a tap on the chat shows it (either mode)
+    hideAfterTap: 6000,   // after a tap on the chat shows it (either mode)
 
     // Phone: how long the fade itself takes
     fadeOut: 550,         // vanishing
